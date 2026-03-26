@@ -73,4 +73,5 @@ Default: save to the user's current working directory or a path they specify. Us
 - The .docx must be fully editable in Microsoft Word — no locked fields, no protection
 - If the user provides a markdown file or notes as source material, transform the content — don't just convert markdown syntax to Word formatting. Restructure for professional document flow.
 - If the document would benefit from a cover page, add one (title + subtitle + rule + page break)
-- For documents over 3 pages, consider adding a page break between major sections
+- **Page breaks go between major section transitions only** — e.g., switching from one category of content to another. Never break right after a title, subtitle, intro paragraph, or summary table. Let introductory content flow naturally into the first section. The reader should see context before hitting a break.
+- For documents over 3 pages, consider page breaks between major sections — but only where a true topic shift justifies it
